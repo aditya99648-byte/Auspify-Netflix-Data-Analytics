@@ -1,0 +1,1 @@
+Evidence images are actual chart outputs and rendered report pages. Open the task's result files locally and use Windows Snipping Tool (Win + Shift + S) for application/browser screenshots if required by the submission form.

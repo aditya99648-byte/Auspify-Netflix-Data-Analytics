@@ -1,0 +1,314 @@
+
+=== Task_01_Data_Cleaning ===
+{
+  "raw_rows": 8807,
+  "clean_rows": 8807,
+  "raw_columns": 12,
+  "clean_columns": 17,
+  "raw_null_cells": 4307,
+  "remaining_null_cells_original_columns": 10,
+  "remaining_null_cells_all_columns": 30,
+  "raw_exact_duplicates": 0,
+  "raw_duplicate_ids_after_exact_removal": 0,
+  "corrected_misplaced_durations": 3,
+  "country_strings_standardized": 7,
+  "missing_date_added": 10,
+  "unknown_rating": 7,
+  "unknown_country": 831,
+  "unknown_director": 2634,
+  "unknown_cast": 825,
+  "validation": "PASS"
+}
+
+=== Task_03_Country_Analysis ===
+{
+  "titles": 8807,
+  "known_country_titles": 7976,
+  "unknown_country_titles": 831,
+  "distinct_countries": 122,
+  "country_title_affiliations": 10012,
+  "multi_country_titles": 1315,
+  "top_10": [
+    {
+      "rank": 1,
+      "country": "United States",
+      "titles": 3690,
+      "share_of_all_titles_pct": 41.9,
+      "Movie": 2752,
+      "TV Show": 938
+    },
+    {
+      "rank": 2,
+      "country": "India",
+      "titles": 1046,
+      "share_of_all_titles_pct": 11.88,
+      "Movie": 962,
+      "TV Show": 84
+    },
+    {
+      "rank": 3,
+      "country": "United Kingdom",
+      "titles": 806,
+      "share_of_all_titles_pct": 9.15,
+      "Movie": 534,
+      "TV Show": 272
+    },
+    {
+      "rank": 4,
+      "country": "Canada",
+      "titles": 445,
+      "share_of_all_titles_pct": 5.05,
+      "Movie": 319,
+      "TV Show": 126
+    },
+    {
+      "rank": 5,
+      "country": "France",
+      "titles": 393,
+      "share_of_all_titles_pct": 4.46,
+      "Movie": 303,
+      "TV Show": 90
+    },
+    {
+      "rank": 6,
+      "country": "Japan",
+      "titles": 318,
+      "share_of_all_titles_pct": 3.61,
+      "Movie": 119,
+      "TV Show": 199
+    },
+    {
+      "rank": 7,
+      "country": "Spain",
+      "titles": 232,
+      "share_of_all_titles_pct": 2.63,
+      "Movie": 171,
+      "TV Show": 61
+    },
+    {
+      "rank": 8,
+      "country": "South Korea",
+      "titles": 231,
+      "share_of_all_titles_pct": 2.62,
+      "Movie": 61,
+      "TV Show": 170
+    },
+    {
+      "rank": 9,
+      "country": "Germany",
+      "titles": 226,
+      "share_of_all_titles_pct": 2.57,
+      "Movie": 182,
+      "TV Show": 44
+    },
+    {
+      "rank": 10,
+      "country": "Mexico",
+      "titles": 169,
+      "share_of_all_titles_pct": 1.92,
+      "Movie": 111,
+      "TV Show": 58
+    }
+  ]
+}
+
+=== Task_05_Rating_Genre_Analysis ===
+{
+  "titles": 8807,
+  "rating_categories_including_unknown": 15,
+  "known_ratings": 8800,
+  "genres": 42,
+  "genre_title_affiliations": 19323,
+  "top_ratings": [
+    {
+      "rating": "TV-MA",
+      "titles": 3207,
+      "share_pct": 36.41
+    },
+    {
+      "rating": "TV-14",
+      "titles": 2160,
+      "share_pct": 24.53
+    },
+    {
+      "rating": "TV-PG",
+      "titles": 863,
+      "share_pct": 9.8
+    },
+    {
+      "rating": "R",
+      "titles": 799,
+      "share_pct": 9.07
+    },
+    {
+      "rating": "PG-13",
+      "titles": 490,
+      "share_pct": 5.56
+    },
+    {
+      "rating": "TV-Y7",
+      "titles": 334,
+      "share_pct": 3.79
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "International Movies",
+      "titles": 2752,
+      "share_of_titles_pct": 31.25
+    },
+    {
+      "genre": "Dramas",
+      "titles": 2427,
+      "share_of_titles_pct": 27.56
+    },
+    {
+      "genre": "Comedies",
+      "titles": 1674,
+      "share_of_titles_pct": 19.01
+    },
+    {
+      "genre": "International TV Shows",
+      "titles": 1351,
+      "share_of_titles_pct": 15.34
+    },
+    {
+      "genre": "Documentaries",
+      "titles": 869,
+      "share_of_titles_pct": 9.87
+    },
+    {
+      "genre": "Action & Adventure",
+      "titles": 859,
+      "share_of_titles_pct": 9.75
+    },
+    {
+      "genre": "TV Dramas",
+      "titles": 763,
+      "share_of_titles_pct": 8.66
+    },
+    {
+      "genre": "Independent Movies",
+      "titles": 756,
+      "share_of_titles_pct": 8.58
+    },
+    {
+      "genre": "Children & Family Movies",
+      "titles": 641,
+      "share_of_titles_pct": 7.28
+    },
+    {
+      "genre": "Romantic Movies",
+      "titles": 616,
+      "share_of_titles_pct": 6.99
+    }
+  ],
+  "top_movie_rating": "TV-MA",
+  "top_tv_rating": "TV-MA"
+}
+
+=== Task_06_Business_Insights ===
+{
+  "total_titles": 8807,
+  "types": [
+    {
+      "type": "Movie",
+      "titles": 6131,
+      "share_pct": 69.62
+    },
+    {
+      "type": "TV Show",
+      "titles": 2676,
+      "share_pct": 30.38
+    }
+  ],
+  "release_year_range": [
+    1925,
+    2021
+  ],
+  "date_added_range": [
+    "2008-01-01",
+    "2021-09-25"
+  ],
+  "unknown_date_added": 10,
+  "unknown_country": 831,
+  "peak_release_year": 2018,
+  "peak_release_count": 1147,
+  "peak_addition_year": 2019,
+  "peak_addition_count": 2016,
+  "additions_2018": 1649,
+  "additions_2019": 2016,
+  "additions_2020": 1879,
+  "additions_2021_partial": 1498,
+  "median_movie_minutes": 98.0,
+  "median_tv_seasons": 1.0,
+  "top_countries": [
+    {
+      "country": "United States",
+      "titles": 3690
+    },
+    {
+      "country": "India",
+      "titles": 1046
+    },
+    {
+      "country": "United Kingdom",
+      "titles": 806
+    },
+    {
+      "country": "Canada",
+      "titles": 445
+    },
+    {
+      "country": "France",
+      "titles": 393
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "International Movies",
+      "titles": 2752
+    },
+    {
+      "genre": "Dramas",
+      "titles": 2427
+    },
+    {
+      "genre": "Comedies",
+      "titles": 1674
+    },
+    {
+      "genre": "International TV Shows",
+      "titles": 1351
+    },
+    {
+      "genre": "Documentaries",
+      "titles": 869
+    }
+  ],
+  "top_ratings": [
+    {
+      "rating": "TV-MA",
+      "titles": 3207
+    },
+    {
+      "rating": "TV-14",
+      "titles": 2160
+    },
+    {
+      "rating": "TV-PG",
+      "titles": 863
+    },
+    {
+      "rating": "R",
+      "titles": 799
+    },
+    {
+      "rating": "PG-13",
+      "titles": 490
+    }
+  ]
+}
+Created /workspace/scratch/cc5829f670a7/Auspify_Netflix_Analytics/Task_06_Business_Insights/outputs/Netflix_Business_Insights_Report.pdf
+
+All analyses and the PDF report regenerated.

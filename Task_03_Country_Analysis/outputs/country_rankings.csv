@@ -1,0 +1,123 @@
+rank,country,titles,share_of_all_titles_pct,Movie,TV Show
+1,United States,3690,41.9,2752,938
+2,India,1046,11.88,962,84
+3,United Kingdom,806,9.15,534,272
+4,Canada,445,5.05,319,126
+5,France,393,4.46,303,90
+6,Japan,318,3.61,119,199
+7,Spain,232,2.63,171,61
+8,South Korea,231,2.62,61,170
+9,Germany,226,2.57,182,44
+10,Mexico,169,1.92,111,58
+11,China,162,1.84,114,48
+12,Australia,160,1.82,94,66
+13,Egypt,117,1.33,102,15
+14,Turkey,113,1.28,83,30
+15,Hong Kong,105,1.19,100,5
+16,Nigeria,103,1.17,94,9
+17,Italy,100,1.14,75,25
+18,Brazil,97,1.1,66,31
+19,Argentina,91,1.03,71,20
+20,Belgium,90,1.02,78,12
+21,Indonesia,90,1.02,86,4
+22,Taiwan,89,1.01,19,70
+23,Philippines,83,0.94,80,3
+24,Thailand,70,0.79,46,24
+25,South Africa,62,0.7,51,11
+26,Colombia,52,0.59,20,32
+27,Netherlands,50,0.57,42,8
+28,Denmark,48,0.55,34,14
+29,Ireland,46,0.52,32,14
+30,Sweden,42,0.48,31,11
+31,Poland,41,0.47,32,9
+32,Singapore,41,0.47,18,23
+33,United Arab Emirates,37,0.42,36,1
+34,New Zealand,33,0.37,25,8
+35,Lebanon,31,0.35,24,7
+36,Israel,30,0.34,19,11
+37,Norway,30,0.34,21,9
+38,Chile,29,0.33,24,5
+39,Russia,27,0.31,11,16
+40,Malaysia,26,0.3,18,8
+41,Pakistan,24,0.27,20,4
+42,Czech Republic,22,0.25,16,6
+43,Switzerland,19,0.22,18,1
+44,Romania,14,0.16,14,0
+45,Uruguay,14,0.16,13,1
+46,Saudi Arabia,13,0.15,9,4
+47,Austria,12,0.14,11,1
+48,Luxembourg,12,0.14,10,2
+49,Finland,11,0.12,7,4
+50,Greece,11,0.12,9,2
+51,Hungary,11,0.12,10,1
+52,Iceland,11,0.12,8,3
+53,Bulgaria,10,0.11,10,0
+54,Peru,10,0.11,10,0
+55,Qatar,10,0.11,10,0
+56,Jordan,9,0.1,7,2
+57,Kuwait,8,0.09,5,3
+58,Serbia,7,0.08,7,0
+59,Vietnam,7,0.08,7,0
+60,Cambodia,6,0.07,6,0
+61,Kenya,6,0.07,6,0
+62,Morocco,6,0.07,6,0
+63,Portugal,6,0.07,6,0
+64,Ghana,5,0.06,5,0
+65,West Germany,5,0.06,3,2
+66,Bangladesh,4,0.05,4,0
+67,Croatia,4,0.05,3,1
+68,Iran,4,0.05,4,0
+69,Venezuela,4,0.05,4,0
+70,Algeria,3,0.03,3,0
+71,Malta,3,0.03,2,1
+72,Senegal,3,0.03,2,1
+73,Slovenia,3,0.03,3,0
+74,Soviet Union,3,0.03,3,0
+75,Syria,3,0.03,2,1
+76,Ukraine,3,0.03,1,2
+77,Zimbabwe,3,0.03,3,0
+78,Cayman Islands,2,0.02,2,0
+79,Georgia,2,0.02,2,0
+80,Guatemala,2,0.02,2,0
+81,Iraq,2,0.02,2,0
+82,Mauritius,2,0.02,1,1
+83,Namibia,2,0.02,2,0
+84,Nepal,2,0.02,2,0
+85,Afghanistan,1,0.01,1,0
+86,Albania,1,0.01,1,0
+87,Angola,1,0.01,1,0
+88,Armenia,1,0.01,1,0
+89,Azerbaijan,1,0.01,0,1
+90,Bahamas,1,0.01,1,0
+91,Belarus,1,0.01,0,1
+92,Bermuda,1,0.01,1,0
+93,Botswana,1,0.01,1,0
+94,Burkina Faso,1,0.01,1,0
+95,Cameroon,1,0.01,1,0
+96,Cuba,1,0.01,0,1
+97,Cyprus,1,0.01,0,1
+98,Dominican Republic,1,0.01,1,0
+99,East Germany,1,0.01,1,0
+100,Ecuador,1,0.01,1,0
+101,Ethiopia,1,0.01,1,0
+102,Jamaica,1,0.01,1,0
+103,Kazakhstan,1,0.01,1,0
+104,Latvia,1,0.01,1,0
+105,Liechtenstein,1,0.01,1,0
+106,Lithuania,1,0.01,1,0
+107,Malawi,1,0.01,1,0
+108,Mongolia,1,0.01,1,0
+109,Montenegro,1,0.01,1,0
+110,Mozambique,1,0.01,1,0
+111,Nicaragua,1,0.01,1,0
+112,Palestine,1,0.01,1,0
+113,Panama,1,0.01,1,0
+114,Paraguay,1,0.01,1,0
+115,Puerto Rico,1,0.01,0,1
+116,Samoa,1,0.01,1,0
+117,Slovakia,1,0.01,1,0
+118,Somalia,1,0.01,1,0
+119,Sri Lanka,1,0.01,1,0
+120,Sudan,1,0.01,1,0
+121,Uganda,1,0.01,1,0
+122,Vatican City,1,0.01,1,0

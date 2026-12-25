@@ -1,0 +1,90 @@
+{
+  "titles": 8807,
+  "known_country_titles": 7976,
+  "unknown_country_titles": 831,
+  "distinct_countries": 122,
+  "country_title_affiliations": 10012,
+  "multi_country_titles": 1315,
+  "top_10": [
+    {
+      "rank": 1,
+      "country": "United States",
+      "titles": 3690,
+      "share_of_all_titles_pct": 41.9,
+      "Movie": 2752,
+      "TV Show": 938
+    },
+    {
+      "rank": 2,
+      "country": "India",
+      "titles": 1046,
+      "share_of_all_titles_pct": 11.88,
+      "Movie": 962,
+      "TV Show": 84
+    },
+    {
+      "rank": 3,
+      "country": "United Kingdom",
+      "titles": 806,
+      "share_of_all_titles_pct": 9.15,
+      "Movie": 534,
+      "TV Show": 272
+    },
+    {
+      "rank": 4,
+      "country": "Canada",
+      "titles": 445,
+      "share_of_all_titles_pct": 5.05,
+      "Movie": 319,
+      "TV Show": 126
+    },
+    {
+      "rank": 5,
+      "country": "France",
+      "titles": 393,
+      "share_of_all_titles_pct": 4.46,
+      "Movie": 303,
+      "TV Show": 90
+    },
+    {
+      "rank": 6,
+      "country": "Japan",
+      "titles": 318,
+      "share_of_all_titles_pct": 3.61,
+      "Movie": 119,
+      "TV Show": 199
+    },
+    {
+      "rank": 7,
+      "country": "Spain",
+      "titles": 232,
+      "share_of_all_titles_pct": 2.63,
+      "Movie": 171,
+      "TV Show": 61
+    },
+    {
+      "rank": 8,
+      "country": "South Korea",
+      "titles": 231,
+      "share_of_all_titles_pct": 2.62,
+      "Movie": 61,
+      "TV Show": 170
+    },
+    {
+      "rank": 9,
+      "country": "Germany",
+      "titles": 226,
+      "share_of_all_titles_pct": 2.57,
+      "Movie": 182,
+      "TV Show": 44
+    },
+    {
+      "rank": 10,
+      "country": "Mexico",
+      "titles": 169,
+      "share_of_all_titles_pct": 1.92,
+      "Movie": 111,
+      "TV Show": 58
+    }
+  ]
+}

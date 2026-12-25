@@ -1,0 +1,93 @@
+{
+  "titles": 8807,
+  "rating_categories_including_unknown": 15,
+  "known_ratings": 8800,
+  "genres": 42,
+  "genre_title_affiliations": 19323,
+  "top_ratings": [
+    {
+      "rating": "TV-MA",
+      "titles": 3207,
+      "share_pct": 36.41
+    },
+    {
+      "rating": "TV-14",
+      "titles": 2160,
+      "share_pct": 24.53
+    },
+    {
+      "rating": "TV-PG",
+      "titles": 863,
+      "share_pct": 9.8
+    },
+    {
+      "rating": "R",
+      "titles": 799,
+      "share_pct": 9.07
+    },
+    {
+      "rating": "PG-13",
+      "titles": 490,
+      "share_pct": 5.56
+    },
+    {
+      "rating": "TV-Y7",
+      "titles": 334,
+      "share_pct": 3.79
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "International Movies",
+      "titles": 2752,
+      "share_of_titles_pct": 31.25
+    },
+    {
+      "genre": "Dramas",
+      "titles": 2427,
+      "share_of_titles_pct": 27.56
+    },
+    {
+      "genre": "Comedies",
+      "titles": 1674,
+      "share_of_titles_pct": 19.01
+    },
+    {
+      "genre": "International TV Shows",
+      "titles": 1351,
+      "share_of_titles_pct": 15.34
+    },
+    {
+      "genre": "Documentaries",
+      "titles": 869,
+      "share_of_titles_pct": 9.87
+    },
+    {
+      "genre": "Action & Adventure",
+      "titles": 859,
+      "share_of_titles_pct": 9.75
+    },
+    {
+      "genre": "TV Dramas",
+      "titles": 763,
+      "share_of_titles_pct": 8.66
+    },
+    {
+      "genre": "Independent Movies",
+      "titles": 756,
+      "share_of_titles_pct": 8.58
+    },
+    {
+      "genre": "Children & Family Movies",
+      "titles": 641,
+      "share_of_titles_pct": 7.28
+    },
+    {
+      "genre": "Romantic Movies",
+      "titles": 616,
+      "share_of_titles_pct": 6.99
+    }
+  ],
+  "top_movie_rating": "TV-MA",
+  "top_tv_rating": "TV-MA"
+}

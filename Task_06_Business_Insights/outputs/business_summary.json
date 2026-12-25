@@ -1,0 +1,101 @@
+{
+  "total_titles": 8807,
+  "types": [
+    {
+      "type": "Movie",
+      "titles": 6131,
+      "share_pct": 69.62
+    },
+    {
+      "type": "TV Show",
+      "titles": 2676,
+      "share_pct": 30.38
+    }
+  ],
+  "release_year_range": [
+    1925,
+    2021
+  ],
+  "date_added_range": [
+    "2008-01-01",
+    "2021-09-25"
+  ],
+  "unknown_date_added": 10,
+  "unknown_country": 831,
+  "peak_release_year": 2018,
+  "peak_release_count": 1147,
+  "peak_addition_year": 2019,
+  "peak_addition_count": 2016,
+  "additions_2018": 1649,
+  "additions_2019": 2016,
+  "additions_2020": 1879,
+  "additions_2021_partial": 1498,
+  "median_movie_minutes": 98.0,
+  "median_tv_seasons": 1.0,
+  "top_countries": [
+    {
+      "country": "United States",
+      "titles": 3690
+    },
+    {
+      "country": "India",
+      "titles": 1046
+    },
+    {
+      "country": "United Kingdom",
+      "titles": 806
+    },
+    {
+      "country": "Canada",
+      "titles": 445
+    },
+    {
+      "country": "France",
+      "titles": 393
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "International Movies",
+      "titles": 2752
+    },
+    {
+      "genre": "Dramas",
+      "titles": 2427
+    },
+    {
+      "genre": "Comedies",
+      "titles": 1674
+    },
+    {
+      "genre": "International TV Shows",
+      "titles": 1351
+    },
+    {
+      "genre": "Documentaries",
+      "titles": 869
+    }
+  ],
+  "top_ratings": [
+    {
+      "rating": "TV-MA",
+      "titles": 3207
+    },
+    {
+      "rating": "TV-14",
+      "titles": 2160
+    },
+    {
+      "rating": "TV-PG",
+      "titles": 863
+    },
+    {
+      "rating": "R",
+      "titles": 799
+    },
+    {
+      "rating": "PG-13",
+      "titles": 490
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>__TITLE__</title>
+<style>
+:root{--ink:#202838;--muted:#647185;--red:#c72d3b;--teal:#39788c;--line:#e1e5e9;--bg:#f3f4f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:14px}
+header{background:#202838;color:white;padding:25px max(24px,calc((100% - 1210px)/2));border-bottom:5px solid var(--red)}header .sub{color:#d5dee9;font-size:13px}h1{font-size:clamp(24px,4vw,38px);margin:7px 0 0;letter-spacing:-1px}main{max-width:1250px;margin:auto;padding:24px}h2{margin:0;font-size:20px;letter-spacing:-.3px}p{margin:5px 0;color:var(--muted);line-height:1.5}.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:end;padding:15px 20px;background:white;border:1px solid var(--line);border-radius:12px}.controls label{font-size:12px;font-weight:700;color:var(--muted);display:flex;flex-direction:column;gap:6px}select,button{font:inherit;padding:9px 12px;background:white;color:var(--ink);border:1px solid #cbd2da;border-radius:7px}button{cursor:pointer;font-weight:700}button:hover{background:#f0f2f5}button:focus,select:focus{outline:3px solid #9ec8d2}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}.kpi,.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.kpi span{display:block;font-size:12px;color:var(--muted);font-weight:700}.kpi strong{font-size:clamp(23px,3vw,35px);letter-spacing:-1px;display:block;margin:5px 0}.kpi small{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:16px 0}.panel{min-width:0}.panel>p{font-size:12px;margin-bottom:13px}.wide{grid-column:1/-1}.bars{display:grid;gap:9px}.barrow{display:grid;grid-template-columns:minmax(92px,38%) 1fr 57px;gap:8px;align-items:center;min-height:25px}.name{font-size:12px;line-height:1.15;overflow-wrap:anywhere}.track{height:17px;border-radius:4px;overflow:hidden;background:#eef0f3;display:flex}.red,.blue{height:100%;min-width:0;transition:width .15s}.red{background:var(--red)}.blue{background:var(--teal)}.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:650;font-size:12px}.legend{display:flex;gap:16px;color:var(--muted);font-size:12px;margin:8px 0 15px}.swatch{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}.notice{padding:15px;color:var(--muted);line-height:1.6;border-left:4px solid var(--teal);background:white;border-radius:6px}.status{margin-left:auto;font-size:12px;color:var(--muted)}.empty{padding:25px;text-align:center;color:var(--muted)}footer{color:var(--muted);font-size:12px;margin:20px 0}
+@media(max-width:760px){main{padding:14px}.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.status{width:100%;margin:0}.barrow{grid-template-columns:minmax(95px,39%) 1fr 48px}}
+</style></head><body><header><div class="sub">AUSPiFY TECHNOLOGIES • Data analysis using Python</div><h1>__TITLE__</h1><div class="sub">Historical catalogue snapshot • source: supplied Netflix titles CSV • records through September 2021</div></header>
+<main><section class="controls" aria-label="Dashboard filters">
+<label>Content type<select id="type"><option value="All">All content</option><option>Movie</option><option>TV Show</option></select></label>
+<label>Release period<select id="period"><option value="All">All years</option><option value="pre2000">Before 2000</option><option value="2000">2000–2009</option><option value="2010">2010–2019</option><option value="2020">2020–2021</option></select></label>
+<label>Categories displayed<select id="limit"><option>10</option><option>15</option><option>20</option></select></label>
+<button id="reset" type="button">Reset filters</button><button id="export" type="button">Export summary CSV</button><span id="status" class="status" aria-live="polite"></span>
+</section>
+<section class="kpis" id="kpis" aria-label="Summary metrics"></section>
+<div class="legend"><span><i class="swatch" style="background:var(--red)"></i>Movies</span><span><i class="swatch" style="background:var(--teal)"></i>TV shows</span></div>
+<section class="grid" id="panels">
+<article class="panel"><h2>Content ratings</h2><p>One rating per title; unknown retained.</p><div id="ratings" class="bars"></div></article>
+<article class="panel"><h2>Genre labels</h2><p>Multi-label; each title can contribute to multiple genres.</p><div id="genres" class="bars"></div></article>
+<article class="panel business"><h2>Country affiliations</h2><p>Multi-label; unknown excluded. Not geographic viewing availability.</p><div id="countries" class="bars"></div></article>
+<article class="panel business"><h2>Catalogue additions by year</h2><p>Unknown dates excluded. 2021 is a partial year.</p><div id="additions" class="bars"></div></article>
+<article class="panel business wide"><h2>Release year distribution</h2><p>Top release years ranked by catalogue title count, not industry production totals.</p><div id="releases" class="bars"></div></article>
+</section>
+<div class="notice"><strong>Interpretation:</strong> Ratings and genres describe content classification, not actual viewer demographics or preferences. Country labels represent catalogue affiliations, not regional streaming rights. The historical snapshot is not Netflix's current catalogue.</div>
+<footer>Prepared for Aditya Kumar Singh • Python-generated analytical dashboard • filter changes apply to every displayed metric.</footer></main>
+<script>
+"use strict";
+const mode="__MODE__", data=__DATA__;
+if(mode==="audience")document.querySelectorAll(".business").forEach(x=>x.remove());
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString("en-IN");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function agg(rows,get,skipUnknown=false){
+ const m=new Map();
+ for(const row of rows) for(const k of new Set(get(row))){
+  if(k===null||k===""||(skipUnknown&&k==="Unknown"))continue;
+  const key=String(k), a=m.get(key)||[0,0]; a[row[0]==="Movie"?0:1]++;m.set(key,a);
+ }
+ return [...m].map(([name,a])=>({name,movie:a[0],tv:a[1],total:a[0]+a[1]})).sort((a,b)=>b.total-a.total||a.name.localeCompare(b.name));
+}
+function chart(id,values,limit,chronological=false){
+ const container=$(id); if(!container)return;
+ let shown=chronological?[...values].sort((a,b)=>Number(a.name)-Number(b.name)):values.slice(0,limit);
+ const max=Math.max(1,...shown.map(x=>x.total));
+ container.innerHTML=shown.length?shown.map(v=>'<div class="barrow" title="'+esc(v.name)+': '+fmt(v.movie)+' movies, '+fmt(v.tv)+' TV shows"><span class="name">'+esc(v.name)+'</span><div class="track" role="img" aria-label="'+esc(v.name)+': '+v.total+' titles"><div class="red" style="width:'+v.movie/max*100+'%"></div><div class="blue" style="width:'+v.tv/max*100+'%"></div></div><span class="num">'+fmt(v.total)+'</span></div>').join(""):'<div class="empty">No matching titles.</div>';
+}
+let tables={};
+function render(){
+ const type=$("type").value, period=$("period").value, limit=Number($("limit").value);
+ const rows=data.filter(r=>(type==="All"||r[0]===type)&&(period==="All"||(period==="pre2000"?r[1]<2000:r[1]>=Number(period)&&r[1]<Number(period)+10)));
+ const movies=rows.filter(r=>r[0]==="Movie").length, tv=rows.length-movies;
+ const known=rows.filter(r=>r[4][0]!=="Unknown").length, rated=rows.filter(r=>r[3]!=="Unknown").length;
+ const pct=v=>rows.length?(v/rows.length*100).toFixed(1)+"%":"—";
+ tables={ratings:agg(rows,r=>[r[3]]),genres:agg(rows,r=>r[5]),countries:agg(rows,r=>r[4],true),additions:agg(rows,r=>[r[2]]),releases:agg(rows,r=>[r[1]])};
+ const cards=[["Titles",fmt(rows.length),"Filtered catalogue"],["Movies",fmt(movies),pct(movies)+" of titles"],["TV shows",fmt(tv),pct(tv)+" of titles"],mode==="audience"?["Known ratings",fmt(rated),pct(rated)+" coverage"]:["Known country",fmt(known),pct(known)+" coverage"]];
+ $("kpis").innerHTML=cards.map(([n,v,s])=>'<div class="kpi"><span>'+n+'</span><strong>'+v+'</strong><small>'+s+'</small></div>').join("");
+ $("status").textContent=fmt(rows.length)+" / "+fmt(data.length)+" titles";
+ for(const [id,values] of Object.entries(tables)) chart(id,values,limit,id==="additions");
+}
+for(const id of ["type","period","limit"])$(id).addEventListener("change",render);
+$("reset").addEventListener("click",()=>{$("type").value="All";$("period").value="All";$("limit").value="10";render();});
+$("export").addEventListener("click",()=>{
+ const lines=["metric,category,movies,tv_shows,total"];
+ for(const [key,values] of Object.entries(tables)) {
+  if(mode==="audience"&&!["ratings","genres"].includes(key))continue;
+  for(const v of values)lines.push([key,'"'+v.name.replace(/"/g,'""')+'"',v.movie,v.tv,v.total].join(","));
+ }
+ const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([lines.join("\n")],{type:"text/csv"}));link.download=mode+"_filtered_summary.csv";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+});
+render();
+</script></body></html>

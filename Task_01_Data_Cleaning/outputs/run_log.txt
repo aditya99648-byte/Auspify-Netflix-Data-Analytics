@@ -1,0 +1,19 @@
+{
+  "raw_rows": 8807,
+  "clean_rows": 8807,
+  "raw_columns": 12,
+  "clean_columns": 17,
+  "raw_null_cells": 4307,
+  "remaining_null_cells_original_columns": 10,
+  "remaining_null_cells_all_columns": 30,
+  "raw_exact_duplicates": 0,
+  "raw_duplicate_ids_after_exact_removal": 0,
+  "corrected_misplaced_durations": 3,
+  "country_strings_standardized": 7,
+  "missing_date_added": 10,
+  "unknown_rating": 7,
+  "unknown_country": 831,
+  "unknown_director": 2634,
+  "unknown_cast": 825,
+  "validation": "PASS"
+}
